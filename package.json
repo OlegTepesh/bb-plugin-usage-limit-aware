@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-usage-limit-aware",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "license": "MIT",
   "author": {
@@ -19,7 +19,7 @@
     "name": "Usage Limit Aware",
     "description": "Let agents check their usage limits and warn you before long work hits a cap.",
     "branding": {
-      "icon": "ChartColumn"
+      "icon": "./icons/usage-limit-aware.svg"
     },
     "server": "./server.ts",
     "skills": [

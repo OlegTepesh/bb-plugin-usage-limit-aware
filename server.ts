@@ -51,6 +51,9 @@ interface Snapshot {
 
 function sleep(ms: number, signal: AbortSignal): Promise<void> {
   return new Promise((resolve) => {
+    // An abort that already fired never dispatches again; without this check
+    // the service would sleep the full interval and miss bb's stop deadline.
+    if (signal.aborted) return resolve();
     const timer = setTimeout(resolve, ms);
     signal.addEventListener(
       "abort",
