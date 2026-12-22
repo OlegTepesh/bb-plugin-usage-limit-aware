@@ -1,8 +1,19 @@
 {
   "name": "bb-plugin-usage-limit-aware",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "type": "module",
   "license": "MIT",
+  "keywords": [
+    "bb-plugin",
+    "usage-limits",
+    "quota",
+    "rate-limits",
+    "push-notifications",
+    "claude-code",
+    "codex",
+    "agents",
+    "reset-times"
+  ],
   "author": {
     "name": "OlegTepesh",
     "url": "https://github.com/OlegTepesh"
@@ -23,6 +34,17 @@
     },
     "server": "./server.ts",
     "app": "./app.tsx"
+  },
+  "bbMarketplace": {
+    "category": "token-usage-and-limits",
+    "secondaryCategories": [
+      "notifications"
+    ],
+    "screenshots": [
+      "./screenshots/settings.png",
+      "./screenshots/provider-picker.png",
+      "./screenshots/agent-tool.png"
+    ]
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.5.0",
